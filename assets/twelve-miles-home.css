@@ -1,0 +1,21 @@
+.firefly-feature{position:relative;overflow:hidden;background:radial-gradient(ellipse at 15% 40%,#57482a60,transparent 55%),#101b1b;color:#eee6d8;padding:90px 0;border-block:1px solid #b99a5b40}
+.firefly-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:center;max-width:1140px;margin:auto}
+.firefly-cover{max-width:320px;width:100%;height:auto;display:block;margin:auto;box-shadow:0 30px 65px #0007;transform:rotate(-2deg)}
+.firefly-kicker{display:inline-block;font:700 10px/1.5 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#e5c480;margin-bottom:20px}
+.firefly-feature h2,.firefly-hero h1{font:400 clamp(52px,6vw,86px)/.98 var(--serif);letter-spacing:-.04em;margin:0 0 28px;color:#f7eddf}
+.firefly-feature .firefly-hook{font:400 clamp(23px,2.5vw,32px)/1.4 var(--serif);color:#e8d3af;margin:0 0 22px}
+.firefly-feature p{font-size:16px;line-height:1.8;color:#cbd0c6;margin:0 0 28px;max-width:620px}
+.firefly-feature .firefly-note{font-size:11px;color:#d2b57b;letter-spacing:.09em;margin:16px 0 0}
+.firefly-hero{padding:152px 0 90px;min-height:90svh}
+.firefly-hero .firefly-cover{max-width:380px;transform:none}
+.firefly-hero .firefly-grid{grid-template-columns:.85fr 1.15fr;gap:85px}
+.firefly-hero .firefly-hook{font-size:clamp(25px,2.7vw,36px)}
+.firefly-summary{background:#f1e9de;color:#31352f;padding:85px 0}
+.firefly-summary .wrap{max-width:820px}
+.firefly-summary h2{font:400 clamp(37px,4vw,54px)/1.1 var(--serif);letter-spacing:-.025em;color:#26332d;margin:0 0 32px}
+.firefly-summary p{font-size:19px;line-height:1.9;margin:0 0 25px}
+.firefly-summary .firefly-closing{font:italic 400 clamp(27px,3vw,37px)/1.4 var(--serif);border-top:1px solid #91806450;padding-top:32px;margin:36px 0 0;color:#655333}
+.firefly-summary .firefly-kicker{color:#75603e}
+.firefly-signup:target{scroll-margin-top:100px}
+@media(max-width:850px){.firefly-grid,.firefly-hero .firefly-grid{gap:40px;grid-template-columns:.8fr 1.2fr}.firefly-feature{padding:65px 0}.firefly-hero{padding-top:130px}}
+@media(max-width:600px){.firefly-grid,.firefly-hero .firefly-grid{grid-template-columns:1fr;gap:40px}.firefly-cover,.firefly-hero .firefly-cover{max-width:240px}.firefly-feature{padding:52px 0}.firefly-hero{padding:112px 0 55px}.firefly-feature h2,.firefly-hero h1{font-size:56px}.firefly-summary{padding:55px 0}.firefly-summary p{font-size:17px}}
